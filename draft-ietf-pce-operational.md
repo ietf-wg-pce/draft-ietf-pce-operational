@@ -11,7 +11,6 @@ consensus: true
 v: 3
 area: ""
 workgroup: "Path Computation Element"
-
 author:
  -
     fullname: Mike Koldychev
